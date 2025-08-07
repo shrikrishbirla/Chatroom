@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chatroom</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/4096/4096358.png" type="image/x-icon">
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div class="panelBody">
+    <div class="onlineUsers">
+      <div class="heading">
+        <h2>Online Users</h2>
+      </div>
+      <ul id="users"></ul>
+    </div>
+  </div>
+  <div class="mainBody">
+    <div class="userBody">
+      <form action="" method="post" id="userInfo">
+        <input type="text" name="username" id="username" placeholder="Username..." autocomplete="off" maxlength="10" required>
+        <button>Enter</button>
+      </form>
+    </div>
+  
+    <div class="messageBody hidden">
+      <ul id="messages"></ul>
+      <form id="messageArea">
+        <input id="input" autocomplete="off" placeholder="Message..." />
+        <button>Send</button>
+      </form>
+    </div>
+  </div>
+</body>
+<script src="script/script.js"></script>
+</html>
